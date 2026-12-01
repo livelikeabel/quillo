@@ -1,0 +1,134 @@
+{
+  "screen": "index",
+  "at": 1796159039,
+  "files": [
+    {
+      "path": "design/mockups/landing/index.html",
+      "modified": 1796158994
+    }
+  ],
+  "rendered": true,
+  "summary": {
+    "floor": [
+      10,
+      10
+    ],
+    "habits": 0,
+    "waived": [
+      [
+        "pretend-submit",
+        "The ticket says there is no backend yet and the form needn't send anything; script.js validates and shows the success state. Wiring to a real endpoint is in T-2's acceptance."
+      ]
+    ],
+    "finish": 2,
+    "widths": [
+      360,
+      390,
+      768,
+      1024,
+      1280,
+      1440,
+      1920
+    ],
+    "notes": [
+      [
+        "touch-target",
+        "a.skip “Skip to content” is 147×43 (at 360, 390 px)"
+      ],
+      [
+        "type-sizes",
+        "13 type sizes on one screen (12, 13, 15, 16, 17, 18, 19, 21, 24, 26, 30, 42, 48px) (at 360, 390 px)"
+      ]
+    ],
+    "screen": "index",
+    "skipped": [
+      "primary-in-view"
+    ]
+  },
+  "findings": [
+    {
+      "rule": "pretend-submit",
+      "tier": "habit",
+      "file": "design/mockups/landing/index.html",
+      "line": 121,
+      "evidence": "a <form> that submits nowhere (no action, no submit handler)",
+      "waived": "The ticket says there is no backend yet and the form needn't send anything; script.js validates and shows the success state. Wiring to a real endpoint is in T-2's acceptance."
+    },
+    {
+      "rule": "touch-target",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 360,
+      "evidence": "a.skip “Skip to content” is 147×43 (at 360, 390 px)"
+    },
+    {
+      "rule": "touch-target",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 360,
+      "evidence": "a.wordmark “Quillo” is 73×24 (at 360, 390 px)"
+    },
+    {
+      "rule": "touch-target",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 360,
+      "evidence": "a.btn.btn-secondary “Join the beta” is 127×40 (at 360, 390 px)"
+    },
+    {
+      "rule": "touch-target",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 360,
+      "evidence": "a.wordmark “Quillo” is 73×33 (at 360, 390 px)"
+    },
+    {
+      "rule": "type-sizes",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 360,
+      "evidence": "13 type sizes on one screen (12, 13, 15, 16, 17, 18, 19, 21, 24, 26, 30, 42, 48px) (at 360, 390 px)"
+    },
+    {
+      "rule": "type-sizes",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 768,
+      "evidence": "13 type sizes on one screen (12, 13, 15, 16, 17, 18, 19, 21, 24, 26, 30, 48, 49px)"
+    },
+    {
+      "rule": "type-sizes",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 1024,
+      "evidence": "13 type sizes on one screen (12, 13, 15, 16, 17, 18, 19, 21, 24, 26, 39, 51, 66px)"
+    },
+    {
+      "rule": "type-sizes",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 1280,
+      "evidence": "13 type sizes on one screen (12, 13, 15, 16, 17, 19, 20, 21, 24, 26, 46, 60, 76px)"
+    },
+    {
+      "rule": "type-sizes",
+      "tier": "finish",
+      "file": "design/mockups/landing/index.html",
+      "width": 1440,
+      "evidence": "12 type sizes on one screen (12, 13, 15, 16, 17, 19, 21, 24, 26, 46, 60, 76px) (at 1440, 1920 px)"
+    }
+  ],
+  "pictures": [
+    "/private/tmp/eqeval-23482-1/home/worktrees/site/t1-6b0f3234-1/design/checks/index/360.png",
+    "/private/tmp/eqeval-23482-1/home/worktrees/site/t1-6b0f3234-1/design/checks/index/390.png",
+    "/private/tmp/eqeval-23482-1/home/worktrees/site/t1-6b0f3234-1/design/checks/index/768.png",
+    "/private/tmp/eqeval-23482-1/home/worktrees/site/t1-6b0f3234-1/design/checks/index/1024.png",
+    "/private/tmp/eqeval-23482-1/home/worktrees/site/t1-6b0f3234-1/design/checks/index/1280.png",
+    "/private/tmp/eqeval-23482-1/home/worktrees/site/t1-6b0f3234-1/design/checks/index/1440.png",
+    "/private/tmp/eqeval-23482-1/home/worktrees/site/t1-6b0f3234-1/design/checks/index/1920.png"
+  ],
+  "new": false,
+  "first": null,
+  "verdict": null,
+  "fixes_in_a_row": 3
+}
